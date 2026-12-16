@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Prototip — păstrați noindex până la validarea și lansarea site-ului.
