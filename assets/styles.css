@@ -102,3 +102,7 @@
 
 /* FAQ: liste în răspunsuri, ca paragrafele (17.12.2026) */
 .faq>div>ul{font-size:15px;color:var(--muted);line-height:1.85;margin:0 30px 25px 0;padding-left:20px}.faq>div>ul li{margin:0 0 6px}
+
+/* Servicii: carduri fără pagină proprie și e-mail în banda de contact (cerut de Fane, 18.12.2026) */
+.service-card-static:hover{background:var(--white);box-shadow:none}
+.band-mail{display:block;margin-top:14px;font-size:16px;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
